@@ -7,7 +7,7 @@ A beginner-friendly machine learning project that predicts median house values o
 ```
 .
 ├── task1_ml_linear_regression.ipynb        # Notebook with code, plots and comments
-├── House_Price_Prediction_Report.pdf # Short project report
+├── House_Price_Prediction_Report.pdf       # Short project report
 ├── house_price_model.pkl                   # Saved trained model
 ├── predict.py                              # Predict a price from new inputs
 ├── requirements.txt                        # Python dependencies
